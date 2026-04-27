@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lev Tolstoi | Arhiva Digitală</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,900;1,400&family=Plus+Jakarta+Sans:wght@300;800&display=swap" rel="stylesheet">
+    <style>
+        :root { --accent: #d4a373; --bg: #0a0a0a; --text: #e0e0e0; }
+        
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        body {
+            background-color: var(--bg); color: var(--text);
+            font-family: 'Plus Jakarta Sans', sans-serif; margin: 0;
+            background-image: linear-gradient(rgba(212,163,115,0.05) 1px, transparent 1px), 
+                              linear-gradient(90deg, rgba(212,163,115,0.05) 1px, transparent 1px);
+            background-size: 60px 60px;
+        }
+
+        nav { position: fixed; width: 100%; top: 0; padding: 40px; display: flex; justify-content: space-between; z-index: 100; box-sizing: border-box; background: rgba(10,10,10,0.8); backdrop-filter: blur(10px); }
+        .nav-links a { text-decoration: none; color: white; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 3px; font-weight: 800; margin-left: 30px; transition: 0.3s; }
+        .nav-links a:hover { color: var(--accent); }
+
+        .split-container { display: flex; min-height: 100vh; padding-top: 150px; }
+        
+        /* Sidebar stânga */
+        .sidebar { 
+            width: 35%; padding-left: 10%; position: sticky; top: 150px; height: fit-content; 
+            animation: slideUp 1s ease-out;
+        }
+        .sidebar h1 { font-family: 'Playfair Display', serif; font-size: 4.5rem; color: var(--accent); line-height: 1; margin: 0; }
+        .signature { width: 100px; margin-top: 40px; filter: sepia(1) brightness(1.2); opacity: 0.7; }
+
+        /* Conținut dreapta */
+        .content { 
+            width: 55%; padding-right: 10%; padding-bottom: 100px; 
+            animation: slideUp 1s ease-out 0.2s forwards; opacity: 0;
+        }
+
+        /* --- STILUL ADAPTAT DE LA DOSTOIEVSKI --- */
+        .book-card { 
+            background: rgba(255,255,255,0.02); border-left: 2px solid var(--accent); 
+            padding: 30px; margin-bottom: 30px; transition: 0.4s;
+        }
+        .book-card:hover { background: rgba(212,163,115,0.05); transform: scale(1.01); }
+        
+        .book-tag { 
+            font-weight: 800; color: var(--accent); text-transform: uppercase; 
+            letter-spacing: 2px; font-size: 0.8rem; display: block; margin-bottom: 10px; 
+        }
+        
+        .text-tolstoi { font-size: 1.05rem; line-height: 1.7; font-weight: 300; opacity: 0.9; margin: 0; text-align: justify; }
+        .text-tolstoi b { color: var(--accent); font-weight: 600; }
+        /* ---------------------------------------- */
+
+        /* JOCUL: BUSOLA MORALĂ */
+        .game-container {
+            margin-top: 100px; padding: 40px; border: 1px solid rgba(212, 163, 115, 0.3);
+            background: rgba(212, 163, 115, 0.03); text-align: center;
+        }
+        .game-container h3 { font-family: 'Playfair Display', serif; color: var(--accent); margin-bottom: 30px; }
+        .choice-btn {
+            background: transparent; border: 1px solid var(--accent); color: var(--accent);
+            padding: 15px 25px; margin: 10px; cursor: pointer; font-weight: 800;
+            text-transform: uppercase; letter-spacing: 2px; transition: 0.3s;
+        }
+        .choice-btn:hover { background: var(--accent); color: var(--bg); }
+        #verdict { margin-top: 30px; font-style: italic; color: var(--accent); min-height: 50px; font-size: 1.1rem; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div style="font-family: 'Playfair Display'; font-weight: 900; color: var(--accent); font-size: 1.2rem;">RUSSIAN SPIRIT.</div>
+        <div class="nav-links">
+            <a href="index.html">Introducere</a>
+            <a href="dostoievski.html">Dostoievski</a>
+            <a href="tolstoi.html">Tolstoi</a>
+            <a href="cehov.html">Cehov</a>
+            <a href="psihologie.html">Psihologie</a>
+        </div>
+    </nav>
+
+    <div class="split-container">
+        <div class="sidebar">
+            <h1>LEV<br>TOLSTOI</h1>
+            <p style="letter-spacing: 5px; font-weight: 800; margin-top: 20px; opacity: 0.5;">1828 — 1910</p>
+        </div>
+
+        <div class="content">
+            <div class="book-card">
+                <span class="book-tag">Analiză: Anna Karenina</span>
+                <p class="text-tolstoi">
+                    „Anna Karenina” este capodopera literară a lui Tolstoi dedicată vieții de familie. În centrul romanului se află, desigur, aventura amoroasă, dar prin intermediul personajului Levin și al căsătoriei sale ulterioare cu Kitty, ni se propune să reflectăm și asupra temelor creștinismului și morții – două subiecte filosofice care caracterizează întreaga operă a lui Tolstoi. Anna Karenina explorează ce constituie „o viață bună” și ce datorie avem față de familiile noastre. Este opera supremă a marii literaturi deoarece, spre deosebire de porcăriile moral ambigue publicate astăzi, ea ajunge de fapt la un răspuns.
+                </p>
+            </div>
+
+            <div class="book-card">
+                <span class="book-tag">Analiză: Moartea lui Ivan Ilici</span>
+                <p class="text-tolstoi">
+                    Ivan Ilici este un bărbat de vârstă mijlocie care și-a petrecut viața concentrându-se pe cariera sa de funcționar și rămânând detașat emoțional de soția și copiii săi. În urma unui accident, se trezește în pragul unei morți premature, pe care o consideră o teribilă nedreptate. Confruntat cu propria mortalitate, Ivan începe să pună la îndoială tot ceea ce credea despre sensul vieții.
+                </p>
+            </div>
+
+            <div class="book-card">
+                <span class="book-tag">Analiză: Hadji Murat</span>
+                <p class="text-tolstoi">
+                    Ultima operă a lui Tolstoi – o nuvelă captivantă despre lupta dintre cecenii musulmani și ocupanții lor incompetenți – este o fabulă morală puternică pentru vremurile noastre. Inspirată de o figură istorică despre care Tolstoi auzise în timp ce servea în Caucaz, această poveste îl aduce la viață pe renumitul războinic Hadji Murat, un rebel cecen care a luptat cu înverșunare și curaj împotriva Imperiului Rus. Este întâi primit cu brațele deschise, dar apoi închis de ruși sub suspiciunea de a fi spion, iar când află că soția și fiul său sunt ținuți captivi de ceceni, Murat riscă totul pentru a-și salva familia.
+                </p>
+            </div>
+
+            <div class="game-container">
+                <h3>Busola Morală a lui Tolstoi</h3>
+                <p>Ce alegi în viață? Află verdictul contelui:</p>
+                <button class="choice-btn" onclick="getVerdict('cariera')">Succesul în Carieră</button>
+                <button class="choice-btn" onclick="getVerdict('familie')">Simplitatea Familiei</button>
+                <div id="verdict"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function getVerdict(choice) {
+            const v = document.getElementById('verdict');
+            v.style.opacity = 0;
+            setTimeout(() => {
+                if(choice === 'cariera') {
+                    v.innerHTML = "„Ivan Ilici a trăit așa și a murit în agonie. Tolstoi te avertizează: gloria socială este o iluzie goală.”";
+                } else {
+                    v.innerHTML = "„Ca și Levin în Anna Karenina, ai găsit adevărul în simplitate și datoria față de ceilalți. Aceasta este singura viață bună.”";
+                }
+                v.style.opacity = 1;
+            }, 300);
+        }
+        document.getElementById('verdict').style.transition = "opacity 0.5s";
+    </script>
+
+</body>
+</html>

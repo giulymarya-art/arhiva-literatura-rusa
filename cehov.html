@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anton Cehov | Arhiva Digitală</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,900;1,400&family=Plus+Jakarta+Sans:wght@300;800&display=swap" rel="stylesheet">
+    <style>
+        :root { --accent: #d4a373; --bg: #0a0a0a; --text: #e0e0e0; }
+        
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+        body {
+            background-color: var(--bg); color: var(--text);
+            font-family: 'Plus Jakarta Sans', sans-serif; margin: 0;
+            background-image: linear-gradient(rgba(212,163,115,0.05) 1px, transparent 1px), 
+                              linear-gradient(90deg, rgba(212,163,115,0.05) 1px, transparent 1px);
+            background-size: 60px 60px;
+        }
+
+        nav { position: fixed; width: 100%; top: 0; padding: 40px; display: flex; justify-content: space-between; z-index: 100; box-sizing: border-box; background: rgba(10,10,10,0.8); backdrop-filter: blur(10px); }
+        .nav-links a { text-decoration: none; color: white; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 3px; font-weight: 800; margin-left: 30px; transition: 0.3s; }
+        .nav-links a:hover { color: var(--accent); }
+
+        .split-container { display: flex; min-height: 100vh; padding-top: 150px; }
+        
+        .sidebar { width: 35%; padding-left: 10%; position: sticky; top: 150px; height: fit-content; animation: fadeIn 1.5s ease-out; }
+        .sidebar h1 { font-family: 'Playfair Display', serif; font-size: 4.5rem; color: var(--accent); line-height: 1; margin: 0; }
+        .signature { width: 100px; margin-top: 40px; filter: sepia(1) brightness(1.2); opacity: 0.7; }
+
+        .content { width: 55%; padding-right: 10%; padding-bottom: 100px; animation: fadeIn 2s ease-out; }
+        
+        /* --- STILUL ADAPTAT PENTRU CARDURI --- */
+        .book-card { 
+            background: rgba(255,255,255,0.02); border-left: 2px solid var(--accent); 
+            padding: 30px; margin-bottom: 30px; transition: 0.4s;
+        }
+        .book-card:hover { background: rgba(212,163,115,0.05); transform: scale(1.01); }
+        
+        .book-tag { 
+            font-weight: 800; color: var(--accent); text-transform: uppercase; 
+            letter-spacing: 2px; font-size: 0.8rem; display: block; margin-bottom: 10px; 
+        }
+
+        .text-cehov { font-size: 1.05rem; line-height: 1.7; font-weight: 300; opacity: 0.9; margin: 0; text-align: justify; }
+        .text-cehov b { color: var(--accent); font-weight: 600; }
+        
+        .fun-fact { 
+            background: rgba(212, 163, 115, 0.05); padding: 15px; border-radius: 5px; 
+            margin-top: 15px; font-style: italic; font-size: 0.9rem; border: 1px dashed rgba(212,163,115,0.3); 
+        }
+
+        /* JOCUL: PISTOLUL LUI CEHOV */
+        .gun-game {
+            margin-top: 80px; padding: 50px; border: 1px solid rgba(212, 163, 115, 0.3);
+            background: radial-gradient(circle at center, #1a1a1a, #0a0a0a);
+            text-align: center; position: relative; overflow: hidden;
+            transition: background-color 0.3s;
+        }
+        .gun-icon { font-size: 50px; cursor: pointer; transition: transform 0.1s; display: inline-block; filter: sepia(1); }
+        .gun-icon:active { transform: scale(0.8) rotate(-10deg); }
+        #gun-result { margin-top: 30px; font-family: 'Playfair Display', serif; font-size: 1.3rem; color: var(--accent); min-height: 60px; }
+        .instruction { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 2px; opacity: 0.5; margin-bottom: 20px; display: block; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div style="font-family: 'Playfair Display'; font-weight: 900; color: var(--accent); font-size: 1.2rem;">RUSSIAN SPIRIT.</div>
+        <div class="nav-links">
+            <a href="index.html">Introducere</a>
+            <a href="dostoievski.html">Dostoievski</a>
+            <a href="tolstoi.html">Tolstoi</a>
+            <a href="cehov.html">Cehov</a>
+            <a href="psihologie.html">Psihologie</a>
+        </div>
+    </nav>
+
+    <div class="split-container">
+        <div class="sidebar">
+            <h1>ANTON<br>CEHOV</h1>
+            <p style="letter-spacing: 5px; font-weight: 800; margin-top: 20px; opacity: 0.5;">1860 — 1904</p>
+        </div>
+
+        <div class="content">
+            <div class="opere-box">
+                <div class="book-card">
+                    <span class="book-tag">Analiză: Livada de vișini</span>
+                    <p class="text-cehov">
+                        Odată cu declinul vechii ordini sociale, o familie aristocratică se ceartă… fără un motiv anume. „Livada de vișini” este o elegie dedicată tradițiilor pe cale de dispariție și o reamintire a faptului că oamenii trăiesc cele mai amuzante momente în vremuri de disperare — cel puțin, rușii.
+                    </p>
+                    <div class="fun-fact">
+                        <b>Fun fact:</b> În această piesă apar două arme care nu au niciun rol. Cehov nici măcar nu și-a urmat propriul sfat!
+                    </div>
+                </div>
+
+                <div class="book-card">
+                    <span class="book-tag">Analiză: Unchiul Vanya</span>
+                    <p class="text-cehov">
+                        Ivan Voynitsky, cunoscut sub numele de Unchiul Vanya, este profund dezamăgit când își dă seama că și-a sacrificat și irosit viața administrând moșia fostului său cumnat, Serebryakov, despre care descoperă că nu va fi niciodată altceva decât un academician de mâna a doua. Vanya încearcă să-l împuște pe Serebryakov, dar ratează, și lucrurile nu se schimbă prea mult. Niciunul dintre ei nu poate renunța la munca căreia și-au dedicat viața, oricât de lipsită de sens ar fi.
+                    </p>
+                </div>
+
+                <div class="book-card">
+                    <span class="book-tag">Analiză: Trei Surori</span>
+                    <p class="text-cehov">
+                        Cele trei surori trăiesc într-un oraș provincial rus, departe de Moscova, unde au crescut și unde tânjesc să se întoarcă. Dar, copleșite de circumstanțe, de propria inerție și de idealuri nejustificate, ele nu reușesc să-și realizeze visul de a scăpa. „Cele trei surori” este un studiu simfonic al căutării unui scop și a iubirii, precum și al unei profunde dezamăgiriri personale.
+                    </p>
+                </div>
+            </div>
+
+            <div class="gun-game">
+                <span class="instruction">Apasă pe pistol pentru a-i activa principiul</span>
+                <div class="gun-icon" onclick="fireGun()">🔫</div>
+                <div id="gun-result">Dacă apare în actul I...</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const scenarios = [
+            "BANG! În 'Unchiul Vanya', pistolul trage, dar... ratează ținta. Drama rămâne intactă.",
+            "CLICK. În 'Livada de Vișini', pistolul există, dar nimeni nu-l folosește. Cehov își încalcă propria regulă.",
+            "BANG! Regula lui Cehov spune: dacă e pe perete în Actul 1, trebuie să tragă în Actul 3.",
+            "POW! 'Pescărușul' demonstrează că arma este singura cale de ieșire pentru personajul Treplev.",
+            "CLICK. Drama cehoviană: pistolul trage, dar suferința continuă exact ca înainte."
+        ];
+
+        function fireGun() {
+            const result = document.getElementById('gun-result');
+            const randomIdx = Math.floor(Math.random() * scenarios.length);
+            
+            // Efect vizual de flash
+            document.querySelector('.gun-game').style.backgroundColor = "rgba(212, 163, 115, 0.2)";
+            setTimeout(() => {
+                document.querySelector('.gun-game').style.backgroundColor = "transparent";
+            }, 100);
+
+            result.style.opacity = 0;
+            setTimeout(() => {
+                result.innerText = scenarios[randomIdx];
+                result.style.opacity = 1;
+            }, 200);
+        }
+        document.getElementById('gun-result').style.transition = "opacity 0.3s";
+    </script>
+
+</body>
+</html>

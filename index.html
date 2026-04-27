@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arhiva Literaturii Ruse | Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,900;1,400&family=Plus+Jakarta+Sans:wght@300;800&display=swap" rel="stylesheet">
+    <style>
+        :root { 
+            --accent: #d4a373; 
+            --bg: #0a0a0a; 
+            --text: #e0e0e0; 
+        }
+
+        /* Animații */
+        @keyframes fadeInPage {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            margin: 0;
+            overflow-x: hidden;
+            /* FUNDALUL GRID */
+            background-image: 
+                linear-gradient(rgba(212, 163, 115, 0.05) 1px, transparent 1px), 
+                linear-gradient(90deg, rgba(212, 163, 115, 0.05) 1px, transparent 1px);
+            background-size: 60px 60px;
+        }
+
+        /* Navigație */
+        nav {
+            position: fixed;
+            width: 100%;
+            top: 0;
+            padding: 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+            box-sizing: border-box;
+            background: linear-gradient(to bottom, var(--bg), transparent);
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-weight: 900;
+            color: var(--accent);
+            font-size: 1.2rem;
+            letter-spacing: 2px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: white;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-weight: 800;
+            margin-left: 40px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover { color: var(--accent); }
+
+        /* Hero Section */
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 160px 10% 80px 10%;
+            animation: fadeInPage 1.2s ease-out forwards;
+        }
+
+        .hero span {
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 10px;
+            font-size: 0.8rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 8.5vw;
+            margin: 0;
+            line-height: 0.8;
+            margin-bottom: 50px;
+        }
+
+        .intro-text {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            opacity: 0.9;
+            font-weight: 300;
+            max-width: 1200px;
+        }
+
+        .intro-text b { color: var(--accent); font-weight: 800; }
+
+        /* Grila de Autori (4 coloane) */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            border-top: 1px solid rgba(212, 163, 115, 0.2);
+            animation: fadeInPage 1.2s ease-out 0.4s forwards;
+            opacity: 0;
+        }
+
+        .grid-item {
+            padding: 80px 40px;
+            border-right: 1px solid rgba(212, 163, 115, 0.2);
+            transition: all 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+            cursor: pointer;
+        }
+
+        .grid-item:last-child { border-right: none; }
+
+        .grid-item .numar {
+            font-size: 0.8rem;
+            color: var(--accent);
+            font-weight: 800;
+            display: block;
+            margin-bottom: 25px;
+        }
+
+        .grid-item h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin: 0 0 15px 0;
+            letter-spacing: 1px;
+        }
+
+        .grid-item p {
+            font-size: 0.85rem;
+            opacity: 0.5;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        /* Hover Effect */
+        .grid-item:hover {
+            background: var(--accent);
+            color: var(--bg);
+            transform: translateY(-5px);
+        }
+
+        .grid-item:hover .numar, 
+        .grid-item:hover p {
+            color: var(--bg);
+            opacity: 1;
+        }
+
+        @media (max-width: 1024px) {
+            .grid-container { grid-template-columns: 1fr 1fr; }
+            .intro-text { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 12vw; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">RUSSIAN SPIRIT.</div>
+        <div class="nav-links">
+            <a href="index.html">Intoducere</a>
+            <a href="dostoievski.html">Dostoievski</a>
+            <a href="tolstoi.html">Tolstoi</a>
+            <a href="cehov.html">Cehov</a>
+            <a href="psihologie.html">Psihologie</a>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <span>Arhiva Digitală v1.0</span>
+        <h1>LITERATURA<br>RUSĂ.</h1>
+        
+        <div class="intro-text">
+            <div>
+                Literatura rusă, renumită pentru „Epoca de Aur” a secolului al XIX-lea, se caracterizează printr-o intensă explorare filosofică, morală și socială, abordând adesea teme precum mântuirea, nedreptatea și sufletul uman. Dominând literatura universală prin realismul psihologic, autori precum Tolstoi și Dostoievski au folosit romanul ca pe o dezbatere asupra existenței.
+            </div>
+            <div>
+                Asta în timp ce personalități precum Pușkin și Cehov au revoluționat poezia și teatrul, literatura rusă tratează în esență tema supraviețuirii, nu a evadării. Este un spațiu unde cuvintele cântăresc greu, iar estetica se împletește întotdeauna cu etica și suferința.
+            </div>
+        </div>
+    </div>
+
+    <section class="grid-container">
+        <div class="grid-item" onclick="location.href='dostoievski.html'">
+            <span class="numar">01.</span>
+            <h3>DOSTOIEVSKI</h3>
+            <p>Sondarea abisului conștiinței și a dilemelor morale între crimă și mântuire.</p>
+        </div>
+
+        <div class="grid-item" onclick="location.href='tolstoi.html'">
+            <span class="numar">02.</span>
+            <h3>LEV TOLSTOI</h3>
+            <p>Arhitectura vieții sociale și căutarea perfecțiunii etice în marile epopei.</p>
+        </div>
+
+        <div class="grid-item" onclick="location.href='cehov.html'">
+            <span class="numar">03.</span>
+            <h3>ANTON CEHOV</h3>
+            <p>Maestrul nuanțelor, al tăcerilor și al tragediilor mascate de banalitate.</p>
+        </div>
+
+        <div class="grid-item" onclick="location.href='psihologie.html'">
+            <span class="numar">04.</span>
+            <h3>PSIHOLOGIE</h3>
+            <p>Dicționarul conceptelor cheie care definesc "sufletul rus" și personajele sale.</p>
+        </div>
+    </section>
+
+</body>
+</html>

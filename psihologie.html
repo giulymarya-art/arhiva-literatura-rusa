@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Psihologia Sufletului Rus | Arhivă</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,900;1,400&family=Plus+Jakarta+Sans:wght@300;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root { --accent: #d4a373; --bg: #0a0a0a; --text: #e0e0e0; }
+        
+        body {
+            background-color: var(--bg); color: var(--text);
+            font-family: 'Plus Jakarta Sans', sans-serif; margin: 0;
+            background-image: linear-gradient(rgba(212, 163, 115, 0.05) 1px, transparent 1px), 
+                              linear-gradient(90deg, rgba(212, 163, 115, 0.05) 1px, transparent 1px);
+            background-size: 60px 60px; overflow-x: hidden;
+        }
+
+        nav { position: fixed; width: 100%; top: 0; padding: 40px; display: flex; justify-content: space-between; z-index: 100; box-sizing: border-box; background: rgba(10,10,10,0.8); backdrop-filter: blur(10px); }
+        .nav-links a { text-decoration: none; color: white; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 3px; font-weight: 800; margin-left: 30px; }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 150px 20px 100px; text-align: center; }
+
+        .brain-trigger {
+            font-size: 100px; color: var(--accent); cursor: pointer;
+            transition: 0.5s; display: inline-block; margin-bottom: 50px;
+        }
+        
+        .intro-columns {
+            display: none; grid-template-columns: 1fr 1fr; gap: 60px; text-align: justify;
+            animation: fadeIn 1.5s ease-out forwards;
+        }
+        .intro-columns p { line-height: 1.8; font-weight: 300; font-size: 1.05rem; color: var(--text); }
+        
+        /* Uniformitate totala: fara bold, fara culori diferite */
+        .intro-columns b, .intro-columns strong { font-weight: 300; color: var(--text); }
+
+        .concept-grid {
+            display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 100px;
+        }
+        
+        .concept-card {
+            height: 300px; border-radius: 10px; border: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex; flex-direction: column; justify-content: center; align-items: center;
+            cursor: pointer; transition: 0.5s cubic-bezier(0.19, 1, 0.22, 1); 
+            position: relative; overflow: hidden;
+            /* Imagine stabila de pe Unsplash (Carti vechi/Dark Academia) */
+            background-image: url('https://images.unsplash.com/photo-1513001900722-370f803f498d?q=80&w=1000'); 
+            background-position: center;
+            background-size: cover;
+        }
+
+        .concept-card::before {
+            content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.8); transition: 0.4s; z-index: 1;
+        }
+        .concept-card:hover::before { background: rgba(0,0,0,0.6); }
+        .concept-card:hover { border-color: var(--accent); transform: scale(1.02); }
+        
+        .concept-card i, .concept-card span { position: relative; z-index: 2; }
+        .concept-card i { font-size: 2.2rem; color: var(--accent); margin-bottom: 20px; opacity: 0.8; }
+        .concept-card span { letter-spacing: 4px; font-weight: 800; text-transform: uppercase; font-size: 0.8rem; color: #fff; }
+
+        #concept-detail {
+            margin-top: 50px; padding: 40px; border-top: 1px solid rgba(212, 163, 115, 0.2);
+            font-style: italic; color: var(--accent); font-size: 1.1rem;
+            animation: fadeIn 0.8s; display: none; text-align: center;
+        }
+
+        .game-section { margin-top: 150px; padding-bottom: 100px; }
+        .matryoshka-container {
+            position: relative; height: 350px; display: flex; justify-content: center; align-items: center;
+        }
+        .matryoshka {
+            font-size: 200px; color: var(--accent); cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: absolute;
+        }
+        .revelation {
+            font-family: 'Playfair Display', serif; font-size: 2.2rem; color: var(--accent);
+            display: none; animation: zoomIn 1s forwards; letter-spacing: 5px;
+        }
+
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes zoomIn { from { opacity: 0; transform: scale(0.5); } to { opacity: 1; transform: scale(1); } }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div style="font-family: 'Playfair Display'; font-weight: 900; color: var(--accent); font-size: 1.2rem;">RUSSIAN SPIRIT.</div>
+        <div class="nav-links">
+            <a href="index.html">Index</a>
+            <a href="dostoievski.html">Dostoievski</a>
+            <a href="tolstoi.html">Tolstoi</a>
+            <a href="cehov.html">Cehov</a>
+            <a href="psihologie.html">Psihologie</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        
+        <div id="brain-section">
+            <div class="brain-trigger" onclick="revealText()">
+                <i class="fa-solid fa-brain"></i>
+            </div>
+            <p style="opacity: 0.5; letter-spacing: 2px; font-size: 0.7rem;">APASĂ PENTRU A DISECA MINTEA</p>
+        </div>
+
+        <div class="intro-columns" id="text-reveal">
+            <div>
+                <p>Ce anume conferă romanului rus clasic puterea sa asupra imaginației? Au existat numeroase încercări de a defini trăsăturile sale unice și de a explica ascensiunea sa la preeminență pe un teren atât de puțin promițător. La baza majorității analizelor se află percepția că literatura rusă și-a atins statutul actual printr-o dialectică cu tradițiile vest-europene.</p>
+                <p>Bakhtin a oferit un model teoretic pentru acest proces, trecând de la considerarea tradiției occidentale ca „discurs autoritar” la considerarea acesteia ca „discurs persuasiv interior”; un dance complex în care partenerii se ating ușor, se îmbrățișează și se îndepărtează, uneori topindu-se într-o mișcare comună și alteori afirmându-și cu voce tare diferența.</p>
+            </div>
+            <div>
+                <p>Este deja un lucru binecunoscut faptul că romancierii ruși clasici – Dostoievski, Turgenev, Tolstoi – se disting printr-o abilitate fără egal de a descrie stările sufletești complexe ale personajelor lor. Încă din 1856, criticul rus Cernîșevski l-a lăudat pe Tolstoi pentru redarea superlativă a „dialecticii sufletului”, prin care se referea la disecția minuțioasă a vieții interioare a eroilor săi. </p>
+                <p>Virginia Woolf a rezumat excelent această forță: „Ei nu ne rivalizează în comedia de moravuri, dar după ce citim Tolstoi simțim întotdeauna că am putea sacrifica priceperea noastră în această direcție pentru ceva din psihologia profundă și sinceritatea superbă a scriitorilor ruși.”</p>
+            </div>
+        </div>
+
+        <div class="concept-grid">
+            <div class="concept-card" onclick="showConcept('nihilism')">
+                <i class="fa-solid fa-burst"></i>
+                <span>Nihilismul</span>
+            </div>
+            <div class="concept-card" onclick="showConcept('dusha')">
+                <i class="fa-solid fa-infinity"></i>
+                <span>Sufletul Rus</span>
+            </div>
+            <div class="concept-card" onclick="showConcept('suferinta')">
+                <i class="fa-solid fa-fire-smoke"></i>
+                <span>Suferința</span>
+            </div>
+        </div>
+
+        <div id="concept-detail"></div>
+
+        <div class="game-section">
+            <h2 style="font-family: 'Playfair Display'; font-size: 2rem; color: var(--accent); margin-bottom: 40px;">Căutarea Esenței</h2>
+            <div class="matryoshka-container">
+                <div id="doll" class="matryoshka" onclick="shrinkDoll()">🪆</div>
+                <div id="final-text" class="revelation">„OMUL ESTE UN MISTER.”</div>
+            </div>
+            <p id="game-hint" style="margin-top: 20px; opacity: 0.5;">Dă click pe păpușă pentru a o deschide</p>
+        </div>
+
+    </div>
+
+    <script>
+        // Logica pentru dezvaluirea textului
+        function revealText() {
+            document.getElementById('brain-section').style.display = 'none';
+            document.getElementById('text-reveal').style.display = 'grid';
+        }
+
+        // Logica pentru butoane concepte
+        const concepts = {
+            nihilism: "Nihilismul rus nu este doar negare, ci o rebeliune împotriva vechilor idoli. Personajul Bazarov demonstrează că a nega totul este primul pas spre o libertate brutală și rece.",
+            dusha: "„Dusha” reprezintă imensitatea stepei mutată în interiorul omului. Este o stare de spirit care refuză logica vestică în favoarea unei pasiuni care poate trece de la extaz la agonie într-o secundă.",
+            suferinta: "În universul rus, suferința nu este o greșeală, ci o monedă de schimb pentru mântuire. Doar prin durere personajele lui Dostoievski reușesc să-și recupereze umanitatea pierdută."
+        };
+
+        function showConcept(key) {
+            const detail = document.getElementById('concept-detail');
+            detail.style.display = 'block';
+            detail.innerText = concepts[key];
+        }
+
+        // Logica pentru Matryoshka
+        let size = 250;
+        let clicks = 0;
+        function shrinkDoll() {
+            clicks++;
+            size -= 40;
+            const doll = document.getElementById('doll');
+            
+            if (clicks < 5) {
+                doll.style.fontSize = size + "px";
+                doll.style.transform = "rotate(" + (clicks * 10) + "deg)";
+            } else {
+                doll.style.display = 'none';
+                document.getElementById('final-text').style.display = 'block';
+                document.getElementById('game-hint').innerText = "Ai ajuns la nucleul psihologiei ruse.";
+            }
+        }
+    </script>
+
+</body>
+</html>

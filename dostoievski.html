@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fyodor Dostoievski | Arhiva Digitală</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,900;1,400&family=Plus+Jakarta+Sans:wght@300;800&display=swap" rel="stylesheet">
+    <style>
+        :root { --accent: #d4a373; --bg: #0a0a0a; --text: #e0e0e0; }
+        
+        /* Animații de intrare */
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateX(-30px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 0.6; }
+            50% { transform: scale(1.05); opacity: 0.9; }
+            100% { transform: scale(1); opacity: 0.6; }
+        }
+
+        body {
+            background-color: var(--bg); color: var(--text);
+            font-family: 'Plus Jakarta Sans', sans-serif; margin: 0;
+            background-image: linear-gradient(rgba(212,163,115,0.05) 1px, transparent 1px), 
+                              linear-gradient(90deg, rgba(212,163,115,0.05) 1px, transparent 1px);
+            background-size: 60px 60px;
+        }
+
+        nav { position: fixed; width: 100%; top: 0; padding: 40px; display: flex; justify-content: space-between; z-index: 100; box-sizing: border-box; background: rgba(10,10,10,0.8); backdrop-filter: blur(10px); }
+        .nav-links a { text-decoration: none; color: white; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 3px; font-weight: 800; margin-left: 30px; transition: 0.3s; }
+        .nav-links a:hover { color: var(--accent); }
+
+        .split-container { display: flex; min-height: 100vh; padding-top: 150px; }
+        
+        /* Partea Stângă - Fixă */
+        .sidebar { 
+            width: 35%; padding-left: 10%; position: sticky; top: 150px; height: fit-content; 
+            animation: slideIn 1s ease-out forwards;
+        }
+        .sidebar h1 { font-family: 'Playfair Display', serif; font-size: 4.5rem; color: var(--accent); line-height: 1; margin: 0; }
+        .signature { width: 100px; margin-top: 40px; filter: sepia(1) brightness(1.2); animation: pulse 4s infinite ease-in-out; }
+
+        /* Partea Dreaptă - Conținut */
+        .content { 
+            width: 55%; padding-right: 10%; padding-bottom: 100px; 
+            animation: slideIn 1s ease-out 0.3s forwards; opacity: 0;
+        }
+        h2 { font-family: 'Playfair Display', serif; font-size: 2.2rem; color: var(--accent); margin-top: 60px; margin-bottom: 25px; }
+        
+        .book-card { 
+            background: rgba(255,255,255,0.02); border-left: 2px solid var(--accent); 
+            padding: 30px; margin-bottom: 30px; transition: 0.4s;
+        }
+        .book-card:hover { background: rgba(212,163,115,0.05); transform: scale(1.01); }
+        .book-tag { font-weight: 800; color: var(--accent); text-transform: uppercase; letter-spacing: 2px; font-size: 0.8rem; display: block; margin-bottom: 10px; }
+        .book-card p { font-size: 1.05rem; line-height: 1.7; font-weight: 300; opacity: 0.9; margin: 0; }
+
+        /* Jocul de Citate */
+        .interactive-box {
+            margin-top: 80px; padding: 50px; border: 1px solid rgba(212,163,115,0.3); text-align: center;
+        }
+        #quote-display { font-family: 'Playfair Display', serif; font-size: 1.6rem; font-style: italic; min-height: 100px; color: var(--accent); }
+        .quote-btn { 
+            margin-top: 25px; padding: 15px 35px; background: transparent; border: 1px solid var(--accent); 
+            color: var(--accent); font-weight: 800; cursor: pointer; text-transform: uppercase; letter-spacing: 2px; transition: 0.3s;
+        }
+        .quote-btn:hover { background: var(--accent); color: var(--bg); }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div style="font-family: 'Playfair Display'; font-weight: 900; color: var(--accent);">RUSSIAN SPIRIT.</div>
+        <div class="nav-links">
+            <a href="index.html">Introducere</a>
+            <a href="dostoievski.html">Dostoievski</a>
+            <a href="tolstoi.html">Tolstoi</a>
+            <A href="cehov.html">Cehov</a>
+            <a href="psihologie.html">Psihologie</a>
+        </div>
+    </nav>
+
+    <div class="split-container">
+        <div class="sidebar">
+            <h1>FYODOR<br>DOSTOIEVSKI</h1>
+            <p style="letter-spacing: 5px; font-weight: 800; margin-top: 20px; opacity: 0.5;">1821 — 1881</p>
+        </div>
+
+        <div class="content">
+            
+            <div class="book-card">
+                <span class="book-tag">Analiză: Crimă și Pedeapsă</span>
+                <p>Un bărbat decide că ar putea fi Napoleon și își cumpără un topor. Așa cum era de așteptat, lucrurile nu merg prea bine pentru bietul Raskolnikov. Dacă nu ai citit încă nimic de Dostoievski, „Crimă și pedeapsă” este, de departe, cea mai bună carte cu care să începi. Este cel mai accesibil și cel mai faimos dintre romanele sale majore. Este o incursiune profundă în ideea că „nu toate ideile sunt create egale”, o lecție despre virtuțile mântuirii și o lectură extrem de distractivă.</p>
+            </div>
+
+            <div class="book-card">
+                <span class="book-tag">Analiză: Nopți Albe</span>
+                <p>Este o nuvelă de început a lui Dostoievski, care urmărește povestea unui cuplu de îndrăgostiți care își deschid sufletele unul în fața celuilalt în decursul a puțin mai puțin de o săptămână. Din nou, un mic detaliu care scapă cititorilor englezi este faptul că fata din roman se prezintă imediat ca „Nastenka”, diminutivul lui „Nastya”, care la rândul său este deja un diminutiv al lui „Anastasia”. Astfel, Dostoievski creează o paradigmă în care știm că Nastenka și iubitul ei fără nume se vor apropia prea mult, prea repede. Nopți albe este explorarea supremă a fericirii și a apropierii umane.</p>
+            </div>
+
+            <div class="book-card">
+                <span class="book-tag">Analiză: Idiotul</span>
+                <p>Ce se întâmplă când un om cu adevărat bun pătrunde într-o societate coruptă? Spoiler: societatea nu-l privește cu ochi buni. Romanul „Idiotul” dezvoltă multe dintre temele din „Nopți albe”, punând sub semnul întrebării ce este „acceptabil din punct de vedere social” pentru noi, oamenii, care suntem în același timp prea superficiali și prea profunzi (în funcție de cine întrebi). Din nou, ne întâlnim cu ingeniosul joc de cuvinte al lui Dostoievski. Protagonistul nostru, prințul Mîșkin, poartă numele unui мышь (mysh’) sau „șoarece” în limba rusă.</p>
+            </div>
+
+            <div class="interactive-box">
+                <div id="quote-display">„Frumosul va salva lumea.”</div>
+                <button class="quote-btn" onclick="nextQuote()">Generați Citat</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        const quotes = [
+            "„Frumosul va salva lumea.”",
+            "„Să iubești înseamnă să vezi un om așa cum l-a intenționat Dumnezeu.”",
+            "„Omul este un mister. Dacă îl vei descifra toată viața, nu spune că ai pierdut timpul.”",
+            "„Iadul este suferința de a nu mai putea iubi.”",
+            "„Dacă vrei să învingi lumea întreagă, învinge-te pe tine însuți.”",
+            "„Fericirea nu stă în fericire, ci în dobândirea ei.”"
+        ];
+        function nextQuote() {
+            const display = document.getElementById('quote-display');
+            const randomQuote = quotes[Math.floor(Math.random() * quotes.length)];
+            display.style.opacity = 0;
+            setTimeout(() => {
+                display.innerText = randomQuote;
+                display.style.opacity = 1;
+            }, 300);
+        }
+        document.getElementById('quote-display').style.transition = "opacity 0.5s";
+    </script>
+
+</body>
+</html>
